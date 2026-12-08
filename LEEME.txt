@@ -1,0 +1,13 @@
+FOTOS DE LA GALAXIA (59 espacios)
+
+Guarda tus 59 fotografías en esta carpeta con estos nombres exactos:
+recuerdo1.jpg
+recuerdo2.jpg
+...
+recuerdo59.jpg
+
+IMPORTANTE:
+- Usa formato JPG y conserva los nombres.
+- Si tus fotos son PNG, conviértelas a JPG o cambia la extensión en script.js.
+- Los espacios sin foto mostrarán una tarjeta decorativa con un corazón.
+- No borres index.html, style.css ni script.js.

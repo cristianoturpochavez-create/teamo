@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Una Navidad para ti ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="luces" aria-hidden="true">✦　●　✧　●　✦　●　✧　●　✦</div>
+  <div class="estrellas-fondo" aria-hidden="true"></div>
+
+  <main class="contenedor">
+    <section class="seccion-carta" id="seccionCarta">
+      <p class="etiqueta">UNA PEQUEÑA SORPRESA PARA ALGUIEN ESPECIAL</p>
+      <h1>Feliz Navidad, mi pequeña pecosa</h1>
+      <p class="subtitulo">Esta Navidad quería regalarte unas palabras...</p>
+
+      <div class="sobre" id="sobre" role="button" tabindex="0" aria-label="Abrir la carta">
+        <div class="solapa"></div>
+        <div class="sello">❤</div>
+        <article class="carta">
+          <div class="mini">✧ PARA TI, CON MUCHO CARIÑO ✧</div>
+          <h2>Mi querida pecosa</h2>
+          <p>
+            En esta Navidad quiero recordarte lo especial que me has echo sentir en estos meses que estuvimos juntos.
+            Gracias por cada sonrisa, cada momento bonito y por hacer que
+            tantos días sean más alegres.
+            <br><br>
+            Deseo que esta fecha esté llena de paz, ilusión y momentos
+            hermosos junto a las personas que quieres tu hermana y tus migas y amigos. Que todos tus sueños
+            sigan creciendo y que nunca te falten razones para sonreír y que todo sea muy precioso viviras muchos momentos especiales
+            con todos los q te rodean.
+            <br><br>
+            No necesito un regalo perfecto: me basta con que te cuides mucho y que consigas a un buen chico que te cuide como yo no pude
+            contigo tengo bonitos recuerdos que los guardare con mucho cariño.
+            <br><br>
+            ¡Feliz Navidad! Que la magia de estas fechas te acompañe hoy
+            y durante todo el año 2027. ❤️
+          </p>
+          <div class="firma">Con todo mi cariño,</div>
+          <div class="firma-nombre">Tu changuito religoso Cris ❤️</div>
+          <div class="estrellitas">✦ ❄ ✦</div>
+          <button class="boton-galaxia" id="botonGalaxia" type="button" hidden>
+            🌌 Abrir nuestra galaxia
+          </button>
+        </article>
+      </div>
+
+      <p class="instruccion" id="instruccion">Toca el sobre para descubrir tu carta 💌</p>
+      <p class="pie">Hecho especialmente para ti.</p>
+    </section>
+
+    <section class="galaxia" id="galaxia" aria-hidden="true">
+      <header class="galaxia-cabecera">
+        <p class="etiqueta">UN LUGAR HECHO DE RECUERDOS</p>
+        <h2>Nuestro pequeño universo <span>♡</span></h2>
+        <p>59 recuerdos, 59 pedacitos de nuestra historia. ✨</p>
+      </header>
+
+      <div class="planeta-decorativo" aria-hidden="true">♡</div>
+      <div class="contador" id="contador">Preparando nuestros recuerdos...</div>
+      <div class="recuerdos" id="recuerdos"></div>
+
+      <p class="ayuda-fotos">
+        Para poner tus fotos, abre la carpeta <b>fotos</b> y reemplaza los archivos de ejemplo
+        por tus imágenes, conservando sus nombres: <b>recuerdo1.jpg</b> hasta <b>recuerdo59.jpg</b>.
+      </p>
+      <button class="boton-volver" id="botonVolver" type="button">← Volver a la carta</button>
+    </section>
+  </main>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-contenido">
+      <button class="cerrar-modal" id="cerrarModal" aria-label="Cerrar">×</button>
+      <img id="fotoAmpliada" alt="Recuerdo seleccionado">
+      <p id="mensajeRecuerdo">Un recuerdo bonito ❤️</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
